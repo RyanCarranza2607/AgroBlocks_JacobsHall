@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="520" viewBox="0 0 960 520" role="img" aria-labelledby="title desc">
+  <title id="title">Vine cell: how media, light, and water move</title>
+  <desc id="desc">Media is filled through the open top before stacking. Water enters a perforated coupling, moves down through media, then through a perforated plate and sloped radial grooves to the next cell. Side daylight arches are lined to retain soil, and vines grow out two planting ports along external poles.</desc>
+  <defs>
+    <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#2376a4"/></marker>
+    <marker id="arrow-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#d69a1a"/></marker>
+    <marker id="arrow-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#32805a"/></marker>
+    <pattern id="media" width="16" height="16" patternUnits="userSpaceOnUse"><rect width="16" height="16" fill="#d7c4a6"/><circle cx="4" cy="5" r="1.4" fill="#ad9270"/><circle cx="12" cy="12" r="1.2" fill="#ad9270"/></pattern>
+  </defs>
+  <rect width="960" height="520" fill="#f8faf8"/>
+  <text x="48" y="52" font-family="Arial,sans-serif" font-size="28" font-weight="700" fill="#263833">VINE CELL · FILL → GROW → DRAIN</text>
+  <text x="48" y="78" font-family="Arial,sans-serif" font-size="14" fill="#60736c">Functional schematic · not to scale</text>
+
+  <!-- Cell and media, sectioned for legibility. -->
+  <rect x="337" y="135" width="286" height="292" rx="7" fill="#e4e9e5" stroke="#40564f" stroke-width="9"/>
+  <rect x="354" y="151" width="252" height="256" fill="url(#media)"/>
+  <path d="M354 151V407M606 151V407" stroke="#294d41" stroke-width="6" stroke-dasharray="10 5"/>
+  <path d="M337 192H366V357H337M623 192H594V357H623" fill="#f8faf8" stroke="#40564f" stroke-width="8"/>
+  <path d="M340 215V343M620 215V343" stroke="#597969" stroke-width="5" stroke-dasharray="12 12"/>
+  <path d="M374 132H586M374 428H586" stroke="#40564f" stroke-width="13" stroke-linecap="round"/>
+  <path d="M424 129V107H536V129M424 430V452H536V430" fill="none" stroke="#40564f" stroke-width="12"/>
+  <path d="M438 412H522" stroke="#576960" stroke-width="11" stroke-linecap="round"/>
+  <g fill="#2376a4">
+    <circle cx="449" cy="412" r="3"/><circle cx="464" cy="412" r="3"/><circle cx="480" cy="412" r="3"/><circle cx="496" cy="412" r="3"/><circle cx="511" cy="412" r="3"/>
+  </g>
+  <!-- Opposed planting passages and vine foliage. -->
+  <path d="M354 253L311 220L296 242L354 296M606 253L649 220L664 242L606 296" fill="url(#media)" stroke="#40564f" stroke-width="7" stroke-linejoin="round"/>
+  <path d="M325 237C290 198 267 199 248 169M635 237C670 198 693 199 712 169" fill="none" stroke="#32805a" stroke-width="6"/>
+  <ellipse cx="244" cy="169" rx="23" ry="12" transform="rotate(-25 244 169)" fill="#64ad77"/>
+  <ellipse cx="278" cy="194" rx="21" ry="11" transform="rotate(28 278 194)" fill="#64ad77"/>
+  <ellipse cx="716" cy="169" rx="23" ry="12" transform="rotate(25 716 169)" fill="#64ad77"/>
+  <ellipse cx="682" cy="194" rx="21" ry="11" transform="rotate(-28 682 194)" fill="#64ad77"/>
+  <path d="M221 123V389M739 123V389" stroke="#60816c" stroke-width="9" stroke-linecap="round"/>
+  <path d="M221 385V459M739 385V459" stroke="#60816c" stroke-width="9" stroke-dasharray="8 8"/>
+
+  <!-- Flow arrows. -->
+  <path d="M480 87V139M479 158V205M479 290V360M480 380V402M480 440V482" stroke="#2376a4" stroke-width="5" fill="none" marker-end="url(#arrow-blue)"/>
+  <path d="M138 286H303M821 286H660" stroke="#d69a1a" stroke-width="4" fill="none" marker-end="url(#arrow-gold)"/>
+  <path d="M303 241L260 196M657 241L700 196" stroke="#32805a" stroke-width="3" fill="none" marker-end="url(#arrow-green)"/>
+
+  <!-- Short direct labels. -->
+  <text x="48" y="128" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#263833">FILL BEFORE STACKING</text>
+  <text x="48" y="154" font-family="Arial,sans-serif" font-size="15" fill="#4f625a">Open top → opaque liner → media</text>
+  <text x="48" y="275" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#263833">SIDE LIGHT</text>
+  <text x="48" y="305" font-family="Arial,sans-serif" font-size="15" fill="#4f625a">Ribbed arches; liner holds media</text>
+  <text x="754" y="126" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#263833">WATER IN</text>
+  <text x="754" y="153" font-family="Arial,sans-serif" font-size="15" fill="#4f625a">Perforated V1.2 cap</text>
+  <text x="754" y="275" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#263833">VINES OUT</text>
+  <text x="754" y="303" font-family="Arial,sans-serif" font-size="15" fill="#4f625a">2 channels · 2 pole guides</text>
+  <text x="48" y="447" font-family="Arial,sans-serif" font-size="17" font-weight="700" fill="#263833">WATER OUT</text>
+  <text x="48" y="473" font-family="Arial,sans-serif" font-size="15" fill="#4f625a">31 plate holes → 12 grooves → next cell</text>
+</svg>

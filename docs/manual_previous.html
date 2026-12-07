@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>AgroBlocks at Jacobs Hall | Earlier editable guide</title>
+<style>
+  :root { --ink:#111111; --muted:#444444; --green:#111111; --pale:#ffffff; --line:#b5b5b5; --box:#e8e8e8; }
+  @page { size: letter; margin: .7in .75in .65in .75in; }
+  * { box-sizing:border-box; }
+  body { margin:0; color:var(--ink); background:white; font-family:Arial,Helvetica,sans-serif; font-size:10pt; line-height:1.35; }
+  .page { height:9.65in; position:relative; page-break-after:always; break-after:page; overflow:hidden; }
+  .page:last-child { page-break-after:auto; break-after:auto; }
+  .running { display:flex; justify-content:space-between; border-bottom:1px solid var(--line); padding:0 0 6px; margin-bottom:15px; color:var(--muted); font-size:8pt; }
+  .foot { position:absolute; bottom:0; left:0; right:0; border-top:1px solid var(--line); padding-top:6px; display:flex; justify-content:space-between; color:var(--muted); font-size:8pt; }
+  h1,h2,h3,p,ul,ol { margin-top:0; }
+  h1 { font-size:22pt; line-height:1.15; letter-spacing:0; margin-bottom:14px; color:var(--ink); }
+  h2 { font-size:15pt; line-height:1.18; margin-bottom:9px; color:var(--ink); }
+  h3 { font-size:10pt; margin:12px 0 5px; color:var(--ink); text-transform:none; letter-spacing:0; }
+  p { margin-bottom:7px; }
+  ul,ol { padding-left:19px; margin-bottom:8px; }
+  li { margin-bottom:4px; }
+  .kicker { color:var(--ink); font-size:9pt; letter-spacing:0; text-transform:none; font-weight:normal; margin-bottom:16px; }
+  .lead { font-size:10.5pt; line-height:1.4; max-width:6.5in; }
+  .small { font-size:8.5pt; color:var(--muted); }
+  .rule { border-top:1px solid var(--line); margin:16px 0; }
+  .grid2 { display:grid; grid-template-columns:1fr 1fr; gap:20px; }
+  .grid3 { display:grid; grid-template-columns:1fr 1fr 1fr; gap:12px; }
+  .card { border:0; padding:0; margin-bottom:10px; }
+  .card h3:first-child { margin-top:0; }
+  .photo { background:var(--box); border:1px solid #999999; min-height:113px; display:block; text-align:center; padding:25px 17px 17px; color:#333333; font-size:8.5pt; margin:10px 0 5px; }
+  .photo--cover { width:3.3in; height:4.3in; margin:24px auto 5px; padding-top:1.35in; }
+  .photo--cell { width:2.25in; height:3in; margin:10px auto 5px; padding-top:0.65in; }
+  .photo--square { width:2.05in; height:2.05in; margin:10px auto 5px; padding-top:0.43in; }
+  .photo--diagram { width:100%; height:1.7in; padding-top:0.42in; }
+  .photo--comparison { width:100%; height:1.45in; padding-top:0.35in; }
+  .photo--stack { width:1.9in; height:2.55in; margin:10px auto 5px; padding-top:0.55in; }
+  .photo--image { padding:0; }
+  .photo--image img { display:block; width:100%; height:100%; object-fit:contain; }
+  .figure-pair { display:flex; align-items:center; justify-content:center; gap:18px; }
+  .figure-pair .photo { margin-left:0; margin-right:0; }
+  .figure-pair .photo--flow { width:3.4in; height:1.9in; padding-top:0.48in; }
+  .caption { color:var(--muted); font-size:8pt; margin-bottom:12px; }
+  .note { border:0; background:none; padding:0; margin:11px 0; }
+  table { width:100%; border-collapse:collapse; margin:8px 0 12px; table-layout:fixed; }
+  th,td { border-bottom:1px solid var(--line); padding:5px 7px 5px 0; text-align:left; vertical-align:top; }
+  th { color:var(--ink); font-size:8.5pt; text-transform:none; letter-spacing:0; border-bottom:1px solid #555555; }
+  .tag { display:inline-block; background:none; color:var(--ink); font-weight:bold; padding:0; font-size:9pt; letter-spacing:0; text-transform:none; }
+  .check { list-style:none; padding-left:0; }
+  .check li::before { content:'□'; display:inline-block; width:17px; font-size:12pt; line-height:8pt; }
+  .toc { width:100%; margin-top:16px; }
+  .toc td { padding:7px 0; font-size:10pt; }
+  .toc td:last-child { text-align:right; width:35px; }
+  .path { font-family:Consolas,'Courier New',monospace; font-size:7.5pt; overflow-wrap:anywhere; }
+  .cover-band { display:none; }
+  .cover-meta { margin-top:26px; border-top:1px solid var(--line); padding-top:10px; }
+  .cover-meta p { margin-bottom:5px; }
+  .tight li { margin-bottom:3px; }
+  .two-col-list { columns:2; column-gap:20px; }
+  @media screen { body { background:#dddddd; } .page { background:white; width:8.5in; height:11in; padding:.7in .75in .65in; margin:16px auto; box-shadow:0 1px 7px #999999; } }
+  @media print { .page { height:9.65in; } }
+
+  .photo--image { background:transparent; border:0; }
+  .photo--cover { width:3.7in; height:4.35in; margin:16px auto 4px; }
+  .photo--cover img { object-fit:contain; }
+  .photo--cell { width:2.65in; height:2.55in; }
+  .figure-pair .photo--flow { width:3.38in; height:2.18in; }
+  .figure-pair { gap:13px; }
+  .component-strip { display:grid; grid-template-columns:repeat(5,1fr); gap:9px; align-items:end; margin:12px 0 5px; }
+  .component-strip .item, .connector-strip .item { border:0; border-bottom:1px solid #b5b5b5; background:white; text-align:center; min-width:0; padding:4px; font-size:7.2pt; line-height:1.12; }
+  .component-strip img { width:100%; height:1.26in; object-fit:contain; display:block; }
+  .connector-strip { display:grid; grid-template-columns:repeat(3,1fr); gap:12px; margin:12px 0 5px; }
+  .connector-strip img { width:100%; height:1.25in; object-fit:contain; display:block; }
+  .image-grid2 { display:grid; grid-template-columns:1fr 1fr; gap:18px; align-items:start; }
+  .image-grid2 img { display:block; width:100%; height:1.94in; object-fit:contain; border:0; background:transparent; }
+  .image-grid2 .wide img { height:2.45in; }
+  .image-grid2 .caption { margin-top:5px; }
+  .pod-inline { display:flex; gap:8px; margin:8px 0 6px; }
+  .pod-inline img { width:48%; height:.9in; object-fit:contain; border:1px solid #b5b5b5; background:#fafafa; }
+  .pod-page .photo--square { width:2.2in; height:2.45in; padding:24px 15px 15px; }
+  .pod-page .photo--image { width:2.75in; padding:0; border:0; background:transparent; }
+  .pod-inline img { border:0; background:transparent; height:1.18in; }
+</style>
+</head>
+<body>
+<section class="page">
+  <div class="kicker">AgroBlocks · Jacobs Hall / builder's guide</div>
+  <h1>AgroBlocks growing cells</h1>
+  <p class="lead">Print a cell, pick its attachments, and set up a small growing trial. This guide follows the STL files in this repository.</p>
+  <div class="photo photo--cover photo--image"><img src="images/tower-isolated.png" alt="Photograph of a printed AgroBlocks tower with early plant growth"></div>
+  <p class="caption">The prototype tower during an early growth trial.</p>
+  <div class="cover-meta">
+    <p><strong>Start with</strong>  One cell, its endcaps, a media plate, and the attachments you want to try.</p>
+    <p><strong>Files</strong>  Printable parts live in <span class="path">cells/</span> and <span class="path">attachments/</span>. Each folder has a short README.</p>
+    <p><strong>Bring to the bench</strong>  Filament, a slicer, a container for a water test, growing medium, and seeds or seedlings.</p>
+  </div>
+  <div class="foot"><span>AgroBlocks / Jacobs Hall</span><span>01</span></div>
+</section>
+
+<section class="page">
+  <div class="running"><span>AgroBlocks builder's guide</span><span>Start here</span></div>
+  <h2>Contents</h2>
+  <p>Pick a cell first. Then choose the connector and planting parts that go with it. The steps below work best when you print one cell and learn how it waters and drains before building a taller stack.</p>
+  <table class="toc"><tr><td>01  One-cell assembly</td><td>03</td></tr><tr><td>02  Microgreens</td><td>04</td></tr><tr><td>03  Leafy greens</td><td>05</td></tr><tr><td>04  Trellis</td><td>06</td></tr><tr><td>05  Connectors and bases</td><td>07</td></tr><tr><td>06  Lids and hook attachment</td><td>08</td></tr><tr><td>07  Growth pods</td><td>09</td></tr><tr><td>08  First growing trial</td><td>10</td></tr></table>
+  <h3>Pick the parts for your cell</h3>
+  <div class="grid2">
+    <div><strong>Microgreens</strong><p>One cylinder and a cap. Good for a compact, short-cycle trial.</p><strong>Leafy greens</strong><p>One barrel, two endcaps, a media plate, and up to three leafy growth pods.</p></div>
+    <div><strong>Trellis</strong><p>One barrel, two endcaps, a media plate, up to two trellis growth pods, and two separately supported 3/8-inch poles.</p><strong>Stack or hang</strong><p>Choose an A or B connector family. Add a base for a freestanding display or the hook attachment for a hanging setup.</p></div>
+  </div>
+  <div class="note"><strong>About A and B:</strong> They are two fit options for the push-turn connector. Start with coupon A; use B if your print comes out loose. Keep the same letter for the A/B connectors in that joint. The hook attachment uses its own fast cap.</div>
+  <p class="small">Import the STLs in millimetres at 100%. A screenshot is a visual reference; the STL in <span class="path">print/</span> is the part to slice.</p>
+  <div class="foot"><span>Contents</span><span>02</span></div>
+</section>
+
+<section class="page">
+  <div class="running"><span>AgroBlocks builder's guide</span><span>01 / assembly</span></div>
+  <h2>One-cell assembly</h2>
+  <p class="lead">Set the printed pieces out in order before adding soil. It is much easier to clear a drain or adjust a lid while the cell is empty.</p>
+  <div class="component-strip"><div class="item"><img src="images/leafy-top-cap.png" alt="Leafy upper endcap CAD view">Upper endcap</div><div class="item"><img src="images/leafy-isolated.png" alt="Leafy cell CAD view">Barrel</div><div class="item"><img src="images/leafy-drain.png" alt="Perforated media plate CAD view">Media plate</div><div class="item"><img src="images/leafy-bottom-isolated.png" alt="Leafy lower endcap CAD view">Lower endcap</div><div class="item"><img src="images/coupler-isolated.png" alt="Coupling cap CAD view">Connector</div></div>
+  <p class="caption">A quick part map for the larger cells. The trellis cell uses its own endcaps and media plate.</p>
+  <div class="grid2">
+    <div><h3>Print</h3><ol class="tight"><li>Open the README beside your chosen STL files. Keep parts at full scale in millimetres.</li><li>Lay the barrel upright and the endcaps and media plate on their broad faces. Check the slicer preview for planting openings and drains.</li><li>Clean away supports and loose strands. Clear the drain holes and the faces where parts meet.</li></ol></div>
+    <div><h3>Put it together</h3><ol class="tight"><li>Place the media plate over the lower center opening, then fit the bottom endcap and upper endcap.</li><li>Add a water-permeable liner if loose medium could fall through the plate or side openings.</li><li>Add the matching connector or base. Pour a little water through the empty cell and watch where it exits before filling it.</li></ol></div>
+  </div>
+  <div class="note"><strong>For trellis cells:</strong> Slide the two poles through the guides and anchor them to the stand or another support. The printed guides keep the poles aligned.</div>
+  <h3>What to keep track of</h3><p>Write down the part names, filament, slicer settings, print time, water test, and any cleanup that helped assembly. A photo before planting makes later changes easier to compare.</p>
+  <div class="foot"><span>One-cell assembly</span><span>03</span></div>
+</section>
+
+<section class="page">
+  <div class="running"><span>AgroBlocks builder's guide</span><span>02 / microgreens</span></div>
+  <h2>Microgreens</h2>
+  <p>The microgreens cylinder is the small option for a quick growing trial. Its cap uses a press-and-turn connection. One cap closes the top; print a second if your setup needs a cap at both ends.</p>
+  <div class="photo photo--cell photo--image"><img src="images/microgreens-isolated.png" alt="Microgreens cell CAD rendering"></div>
+  <p class="caption">Microgreens cell CAD view.</p>
+  <table><tr><th style="width:32%">Part</th><th>Print file in this repository</th></tr><tr><td>Cell</td><td class="path">cells/microgreens/print/Microgreens.stl</td></tr><tr><td>Cap</td><td class="path">cells/microgreens/print/Microgreens-cap.stl</td></tr><tr><td>Fit sample</td><td class="path">cells/microgreens/print/Microgreens-fit-coupon.stl</td></tr></table>
+  <div class="grid2"><div><h3>Print and assemble</h3><ol class="tight"><li>Print the cylinder upright and the cap flat. Check the cap springs and drains in the slicer preview.</li><li>Clear the openings after printing. Align the cap keys with the cylinder slots, press down, turn to the stop, and release.</li><li>To remove the cap, press it down, turn it back, and lift it off.</li></ol></div><div><h3>Grow</h3><ul class="tight"><li>Use a shallow layer of growing medium or an insert that keeps seeds above the drains.</li><li>Water slowly on the first run so you can see how fast water passes through.</li><li>Photograph the crop at planting, first emergence, and harvest.</li></ul></div></div>
+  <div class="note"><strong>Printer note:</strong> The bundled microgreens fit sample spans about 238 mm in X. On a 220 mm bed, slice the cell and cap separately and use an A/B connector coupon from <span class="path">attachments/connectors/print/</span> if you need a smaller connector sample.</div>
+  <div class="foot"><span>Microgreens</span><span>04</span></div>
+</section>
+
+<section class="page">
+  <div class="running"><span>AgroBlocks builder's guide</span><span>03 / leafy greens</span></div>
+  <h2>Leafy greens</h2>
+  <p>This cell has three planting sites around a straight barrel. The separate endcaps and media plate make the inside easy to clean between trials.</p>
+  <div class="figure-pair"><div class="photo photo--cell photo--image"><img src="images/leafy-isolated.png" alt="Leafy cell CAD rendering"></div><div class="photo photo--flow photo--image"><img src="images/leafy-flow.svg" alt="Leafy planting and drainage diagram"></div></div>
+  <p class="caption">Leafy cell and a simple map of planting, light, and drainage.</p>
+  <table><tr><th style="width:31%">Part</th><th>Print file</th></tr><tr><td>Barrel</td><td class="path">cells/leafy-greens/print/Leafy-Greens-barrel.stl</td></tr><tr><td>Two endcaps</td><td class="path">cells/leafy-greens/print/Leafy-Greens-top-endcap.stl<br>cells/leafy-greens/print/Leafy-Greens-bottom-endcap.stl</td></tr><tr><td>Media plate</td><td class="path">cells/leafy-greens/print/Leafy-Greens-media-plate.stl</td></tr></table>
+  <div class="grid2"><div><h3>Assembly</h3><ol class="tight"><li>Print the barrel upright. Put each endcap on its broad face and the plate flat on the bed.</li><li>Set the media plate at the bottom opening, then install the two endcaps.</li><li>Line the plate if your mix is fine enough to fall through. Keep the side openings clear for pods or direct planting.</li></ol></div><div><h3>Planting trial</h3><ul class="tight"><li>Use up to three leafy growth pods, one per planting site, or document a direct-sowing comparison.</li><li>Give each plant enough space for its mature leaves, not just the seedling stage.</li><li>Check the lower drain path after watering and brush away roots or media that collect there.</li></ul></div></div>
+  <div class="foot"><span>Leafy greens</span><span>05</span></div>
+</section>
+
+<section class="page">
+  <div class="running"><span>AgroBlocks builder's guide</span><span>04 / trellis</span></div>
+  <h2>Trellis</h2>
+  <p>The trellis cell has two side planting channels and two pole guides. Use the poles to train a climbing plant; support the poles at the base rather than relying on the printed guides to hold their weight.</p>
+  <div class="figure-pair"><div class="photo photo--cell photo--image"><img src="images/vine-isolated.png" alt="Trellis cell CAD rendering"></div><div class="photo photo--flow photo--image"><img src="images/water-flow.svg" alt="Water path through the trellis cell"></div></div>
+  <p class="caption">Trellis cell and water path. The pole guides sit outside the planting channels.</p>
+  <table><tr><th style="width:32%">Part</th><th>Print file</th></tr><tr><td>Barrel</td><td class="path">cells/trellis/print/Trellis-barrel.stl</td></tr><tr><td>Two endcaps</td><td class="path">cells/trellis/print/Trellis-top-endcap.stl<br>cells/trellis/print/Trellis-bottom-endcap.stl</td></tr><tr><td>Media plate and coupling cap</td><td class="path">cells/trellis/print/Trellis-media-plate.stl<br>cells/trellis/print/Trellis-coupling-cap.stl</td></tr></table>
+  <div class="grid2"><div><h3>Assemble</h3><ol class="tight"><li>Print the barrel upright and the endcaps and plate flat. Clear the side channels and lower drain path.</li><li>Seat the plate above the bottom opening, then install the endcaps and coupling cap.</li><li>Line the cell to hold the chosen medium while leaving drainage open. Add two trellis pods if you are starting plants separately.</li></ol></div><div><h3>Set up the poles</h3><ol class="tight"><li>Cut two nominal 3/8-inch poles for the height of your display.</li><li>Pass them through both guides and secure them to the stand or frame.</li><li>After watering, check the planting channels and the media plate for pooling.</li></ol></div></div>
+  <div class="note"><strong>Bed size:</strong> The barrel is about 219 mm across at its widest point. Check your printer's usable area and brim setting before slicing it on a nominal 220 mm bed.</div>
+  <div class="foot"><span>Trellis</span><span>06</span></div>
+</section>
+
+<section class="page">
+  <div class="running"><span>AgroBlocks builder's guide</span><span>05 / connectors</span></div>
+  <h2>Connectors and bases</h2>
+  <p>The A/B parts let you tune the same push-turn joint to your printer. Pick a letter with the coupon, then use that letter for the coupling cap, base, or trellis guide cap at that joint.</p>
+  <div class="connector-strip"><div class="item"><img src="images/coupler-isolated.png" alt="Coupling cap CAD view">Coupling cap</div><div class="item"><img src="images/leafy-top-isolated.png" alt="Leafy upper endcap CAD view">Cell endcap</div><div class="item"><img src="images/vine-top-isolated.png" alt="Trellis upper endcap CAD view">Trellis endcap</div></div>
+  <p class="caption">The cell endcap meets the selected A or B connector. Use the matching letter throughout the joint.</p>
+  <table><tr><th style="width:28%">Choose</th><th>Files</th></tr><tr><td>Fit A or B</td><td class="path">attachments/connectors/print/Connectors-fit-A.stl<br>attachments/connectors/print/Connectors-fit-B.stl</td></tr><tr><td>Coupling A or B</td><td class="path">attachments/connectors/print/Connectors-coupling-A.stl<br>attachments/connectors/print/Connectors-coupling-B.stl</td></tr><tr><td>Base A or B</td><td class="path">attachments/standard-lids/print/Standard-Lids-base-A.stl<br>attachments/standard-lids/print/Standard-Lids-base-B.stl</td></tr></table>
+  <h3>A simple fit sequence</h3><ol class="tight"><li>Print coupon A. Turn it onto the chosen endcap by hand.</li><li>If A feels loose on your print, use coupon B and the B version of the full connector.</li><li>For a stack, use a coupling cap between cells. For a single-cell display, choose the base that matches the letter of your connector.</li></ol>
+  <div class="note"><strong>Space on the bed:</strong> Each ground base fills a full 220 mm square. Give it a larger printable area if your slicer adds a brim or requires edge clearance.</div>
+  <div class="foot"><span>Connectors and bases</span><span>07</span></div>
+</section>
+
+<section class="page">
+  <div class="running"><span>AgroBlocks builder's guide</span><span>06 / lids</span></div>
+  <h2>Lids and hook attachment</h2>
+  <p>The endcaps close the cell barrel. For a hanging display, the hook attachment adds a collar and hook to a standard fast cap. The collar sits on the outside rim, leaving the cap lock and water opening clear.</p>
+  <div class="image-grid2">
+    <div><h3>Cell endcaps</h3><img src="images/leafy-top-isolated.png" alt="Leafy upper endcap CAD view"><p class="caption">Upper endcap; choose the matching cell folder for the STL.</p><img src="images/leafy-bottom-isolated.png" alt="Leafy lower endcap CAD view"><p class="caption">Lower endcap; seat the media plate before filling the cell.</p></div>
+    <div><h3>Hook attachment</h3><img src="images/hook-attachment.png" alt="Assembled fast cap, collar, and open hook CAD view"><p class="caption">Standard fast cap with the collar and hook attached.</p><p>Print <span class="path">Hook-Cap.stl</span> and <span class="path">Hook-Collar-and-Hook-220mm.stl</span> from <span class="path">attachments/hook-attachment/print/</span>. The plate contains one collar and one hook. Individual STLs are in the same folder if you need a spare.</p></div>
+  </div>
+  <h3>Put the hook together</h3><ol class="tight"><li>Slide the collar over the cap rim. Fit the hook tongue into the collar socket.</li><li>Bond both joints with an adhesive suited to your filament, keeping the lock and water opening clear.</li><li>Insert an M4 pin or bolt through the aligned holes. Let the adhesive cure. Use a secondary tether when suspending a planted cell.</li></ol>
+  <div class="note"><strong>Other top option:</strong> <span class="path">Standard-Lids-trellis-A.stl</span> and <span class="path">Standard-Lids-trellis-B.stl</span> have guide bores for trellis poles. They are in <span class="path">attachments/standard-lids/print/</span>.</div>
+  <div class="foot"><span>Lids and hook attachment</span><span>08</span></div>
+</section>
+
+<section class="page pod-page">
+  <div class="running"><span>AgroBlocks builder's guide</span><span>07 / pods</span></div>
+  <h2>Growth pods</h2>
+  <p>Start seeds in small pockets, then place the pods in the side planting openings. The leafy and trellis cells have their own pod files.</p>
+  <div class="grid2">
+    <div class="card"><h3>Leafy pod · three sites</h3><div class="photo photo--square photo--image"><img src="images/leafy-cell-with-starter-pod.png" alt="Full leafy cell CAD rendering with green growth pods in the side openings"></div><p class="caption">Leafy cell with the side pods in place.</p><p>Print up to three <span class="path">Growth-Pods-leafy.stl</span>, one for each side opening.</p><p class="path">attachments/growth-pods/print/</p></div>
+    <div class="card"><h3>Trellis pod · two channels</h3><div class="photo photo--square photo--image"><img src="images/vine-cell-with-starter-pods.png" alt="Full trellis cell CAD rendering with green growth pods in the side channels"></div><p class="caption">Trellis cell with pods at both planting channels.</p><p>Print two <span class="path">Growth-Pods-trellis.stl</span>, one for each side channel.</p><p class="path">attachments/growth-pods/print/</p></div>
+  </div>
+  <div class="grid2"><div><h3>Seed starting</h3><ol class="tight"><li>Fill each pod with your chosen medium without packing it hard.</li><li>Label the crop and sowing date. Water gently so seeds stay near the surface.</li><li>Move the pod into the cell when the seedling is ready for the light and space at that opening.</li></ol></div><div><h3>What to watch</h3><ul class="tight"><li>Keep the pod opening clear as stems get wider.</li><li>Check that water reaches the pocket and excess drains away.</li><li>Photograph roots and leaves at the same interval for each trial.</li></ul></div></div>
+  <div class="foot"><span>Growth pods</span><span>09</span></div>
+</section>
+
+<section class="page">
+  <div class="running"><span>AgroBlocks builder's guide</span><span>08 / trial notes</span></div>
+  <h2>Your first growing trial</h2>
+  <p>Pick one question that you can answer with a few photos and notes. For example: Does a pod make transplanting cleaner than sowing directly in the cell?</p>
+  <div class="grid2"><div><h3>A short record is enough</h3><table><tr><th>When</th><th>Write down</th></tr><tr><td>Print day</td><td>Part, filament, layer height, print time, cleanup.</td></tr><tr><td>Planting</td><td>Crop, seed count, medium, location, date.</td></tr><tr><td>Watering</td><td>How much went in, drainage, pooling.</td></tr><tr><td>Weekly</td><td>Plant count, photo, leaves, roots, changes.</td></tr><tr><td>Harvest</td><td>Date and usable fresh mass, if measured.</td></tr></table></div><div><h3>If something goes wrong</h3><ul class="tight"><li><strong>Water pools:</strong> clear the plate holes and check for a blocked liner.</li><li><strong>Media falls out:</strong> use a liner with smaller openings.</li><li><strong>Plants shade each other:</strong> use fewer sites or a smaller cultivar.</li><li><strong>A cap is hard to turn:</strong> clear strands from the lock path and recheck the A/B choice.</li><li><strong>Pole leans:</strong> secure it at the stand rather than tightening the printed guide.</li></ul></div></div>
+  <h3>Where to find everything</h3><table><tr><th style="width:31%">Need</th><th>Repository folder</th></tr><tr><td>Cell STLs</td><td class="path">cells/microgreens/ · cells/leafy-greens/ · cells/trellis/</td></tr><tr><td>Connectors, lids, hook, pods</td><td class="path">attachments/connectors/ · attachments/standard-lids/ · attachments/hook-attachment/ · attachments/growth-pods/</td></tr><tr><td>This guide and its visuals</td><td class="path">docs/manual.pdf · docs/manual.html · docs/images/</td></tr></table>
+  <div class="note"><strong>Next print:</strong> Change one thing at a time. Keep the old STL and your notes so you can tell whether the new part or the grow setup made the difference.</div>
+  <div class="foot"><span>Your first growing trial</span><span>10</span></div>
+</section>
+</body></html>
